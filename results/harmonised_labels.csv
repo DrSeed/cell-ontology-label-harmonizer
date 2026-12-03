@@ -1,0 +1,26 @@
+study,label,true_term,name_only,markers,status,name_correct,markers_correct,markers_correct_or_parent,coarse_label
+study A,Oocyte,oocyte,oocyte,oocyte,agree,True,True,True,oocyte
+study A,OSE,ovarian surface epithelial cell,ovarian surface epithelial cell,ovarian surface epithelial cell,agree,True,True,True,ovarian surface epithelial cell
+study A,Pre-GC,pre-granulosa cell,pre-granulosa cell,pre-granulosa cell,agree,True,True,True,pre-granulosa cell
+study A,Cumulus GC,cumulus granulosa cell,cumulus granulosa cell,cumulus granulosa cell,agree,True,True,True,granulosa cell
+study A,Mural GC,mural granulosa cell,mural granulosa cell,mural granulosa cell,agree,True,True,True,granulosa cell
+study A,Theca interna,interna theca cell,interna theca cell,interna theca cell,agree,True,True,True,theca cell
+study A,Early luteal,early luteal cell,early luteal cell,early luteal cell,agree,True,True,True,luteal cell
+study A,Endothelial,endothelial cell,endothelial cell,endothelial cell,agree,True,True,True,endothelial cell
+study A,B cells,B cell,B cell,B cell,agree,True,True,True,B cell
+study B,Germ cells,oocyte,oocyte,oocyte,agree,True,True,True,oocyte
+study B,Epithelium,ovarian surface epithelial cell,ovarian surface epithelial cell,ovarian surface epithelial cell,agree,True,True,True,ovarian surface epithelial cell
+study B,Granulosa,granulosa cell,granulosa cell,granulosa cell,agree,True,True,True,granulosa cell
+study B,Theca,theca cell,theca cell,theca cell,agree,True,True,True,theca cell
+study B,Luteal-Parm1,early luteal cell,luteal cell,early luteal cell,agree,False,True,True,luteal cell
+study B,Mixed Luteal,luteal cell,luteal cell,luteal cell,agree,True,True,True,luteal cell
+study B,Vascular,endothelial cell,endothelial cell,endothelial cell,agree,True,True,True,endothelial cell
+study B,Immune,B cell,(no match),B cell,name unmatched,False,True,True,B cell
+study C,Ooc,oocyte,oocyte,oocyte,agree,True,True,True,oocyte
+study C,GC_1,cumulus granulosa cell,granulosa cell,cumulus granulosa cell,agree,False,True,True,granulosa cell
+study C,GC_2,mural granulosa cell,granulosa cell,mural granulosa cell,agree,False,True,True,granulosa cell
+study C,GC_Lytic,late luteal cell,granulosa cell,late luteal cell,CONFLICT: name says granulosa cell,False,True,True,luteal cell
+study C,Luteal 1,early luteal cell,luteal cell,early luteal cell,agree,False,True,True,luteal cell
+study C,TC,theca cell,theca cell,theca cell,agree,True,True,True,theca cell
+study C,Stroma 3,interna theca cell,(no match),interna theca cell,name unmatched,False,True,True,theca cell
+study C,EC,endothelial cell,endothelial cell,endothelial cell,agree,True,True,True,endothelial cell
