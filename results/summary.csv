@@ -1,0 +1,6 @@
+approach,pct_clusters_correct
+name matching only,72.0
+marker matching,100.0
+"markers, allowing the parent term",100.0
+distinct labels before / after (fine) / after (coarse),25 / 13 / 8
+name-marker conflicts flagged,1
